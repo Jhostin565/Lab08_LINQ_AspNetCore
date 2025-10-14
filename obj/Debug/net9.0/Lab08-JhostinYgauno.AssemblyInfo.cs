@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Lab08-JhostinYgauno")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1ee22326eb4acf61c009c4a76c81c5f1fe0a2487")]
 [assembly: System.Reflection.AssemblyProductAttribute("Lab08-JhostinYgauno")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Lab08-JhostinYgauno")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

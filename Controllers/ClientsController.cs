@@ -2,7 +2,7 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using Lab08_JhostinYgauno.Models;
 
-namespace MiProyectoWeb.Controllers
+namespace Lab08_JhostinYgauno.Controllers
 {
     [ApiController]
     [Route("api/[controller]")]
